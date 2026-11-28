@@ -1,4 +1,6 @@
 interface:
-  display_name: "Graphical Abstract v 0.2"
-  short_description: "Scientific abstracts in editable SVG, PowerPoint or PNG"
-  default_prompt: "Use $graphical-abstract-v0-2 to make a graphical abstract from my research. First ask which output formats and palette I want, with editable SVG and EHJ as the defaults."
+  display_name: "Graphical Abstract v0.2"
+  short_description: "将科研论文与数据制成可编辑 SVG、PowerPoint（.pptx）或高清 PNG 图形摘要"
+  default_prompt: "请用 $graphical-abstract-v0-2 根据我的研究材料制作科研图形摘要，先询问我希望输出的格式与配色方案（默认可编辑 SVG + 1 号 EHJ）。"
+policy:
+  allow_implicit_invocation: true
